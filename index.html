@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Weather App — Học Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>  THỜI TIẾT HIỆN TẠI</h1>
+      <p class="subtitle">Nhập tên thành phố hoặc dùng vị trí của bạn</p>
+    </header>
+
+    <section class="controls">
+      <input id="cityInput" type="search" placeholder="Nhập tên thành phố (ví dụ: Ha noi, Thanh hoa,..)" aria-label="Tên thành phố">
+      <button id="searchBtn">Tìm</button>
+      <button id="geoBtn" title="Dùng vị trí hiện tại">Vị trí của tôi</button>
+
+      <label class="unitLabel">
+        Đơn vị:
+        <select id="unitToggle" aria-label="Đổi đơn vị">
+          <option value="metric">°C</option>  
+          <option value="imperial">°F</option>
+        </select>
+      </label>
+    </section>
+
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+
+    <section id="result" class="result" aria-live="polite"></section>
+
+    <footer class="footer">
+      <small>Demo học tập • Dữ liệu từ OpenWeatherMap</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
